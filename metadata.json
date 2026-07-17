@@ -1,0 +1,6 @@
+{
+  "name": "Royal Chicken & Coffee",
+  "description": "The premium online home of Royal Chicken & Coffee in Nansana, Kampala. Balancing heavy local fast-food cravings with cafe-style drinks. Experience #Feelroyal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
